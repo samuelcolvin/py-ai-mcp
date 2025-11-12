@@ -1,0 +1,15 @@
+Write an FAQ about the ne "Py AI" event series. Make the FAQ as comprehensive as possible.
+
+Write out each section with `---` between each section.
+
+The idea is to provide a space to talk about Python and its usa
+e in GenAI. With talks from lots of experts in Python an GenAI. althought we will mainly talk about Python and AI, we
+welcome contraian views - both on Python and AI.
+
+The first event is a meetup today (11th November 2025) in San Francisco. https://luma.com/gjtfecc7
+
+The next event will be in NYC on November 21st 2025 at the Clay office. https://luma.com/9fpk2sil
+
+The event after that will be in London on the 16th December 2025 at the Google office. https://luma.com/2l9bwqto
+
+We'll have a conference in San Francisco in March 2026.
